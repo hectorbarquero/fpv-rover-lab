@@ -5,8 +5,7 @@ A custom FPV ground rover built from repurposed RC hardware, custom electronics,
 The project started as a rebuilt RC platform assembled from mismatched and salvaged parts. It’s evolving into a programmable long-range robotic vehicle for experimenting with FPV, telemetry, sensing, Arduino-based control, and remote operation.
 
 <p align="center">
-  <img src="docs/images/rover-side.jpg" width="48%">
-  <img src="docs/images/rover-fpv.jpg" width="48%">
+  <img src="docs/images/rover-side.jpg" width="100%">
 </p>
 
 ## Overview
@@ -136,8 +135,9 @@ That makes it useful as a test bed where individual systems can be modified with
 </p>
 
 <p align="center">
-  <img src="docs/images/fpv-goggles.jpg" width="48%">
-  <img src="docs/images/rover-complete.jpg" width="48%">
+  <img src="docs/images/fpv-goggles.jpg" width="32%">
+  <img src="docs/images/rover-complete.jpg" width="32%">
+  <img src="docs/images/rover-fpv.jpg" width="32%">
 </p>
 
 ## Repository
