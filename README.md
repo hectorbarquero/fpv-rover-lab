@@ -115,16 +115,29 @@ This learning project helps to learn reverse engineering and hardware hacking, t
 
 ## Build gallery
 
-<p align="center">
-  <img src="docs/images/electronics.jpg" width="50%">
-  <img src="docs/images/camera.jpg" width="50%">
-</p>
-
-<p align="center">
-  <img src="docs/images/fpv-goggles.jpg" width="32%">
-  <img src="docs/images/rover-complete.jpg" width="32%">
-  <img src="docs/images/rover-fpv.jpg" width="32%">
-</p>
+<table>
+  <tr>
+    <td width="50%">
+      <img src="docs/images/electronics.jpg" width="100%">
+    </td>
+    <td width="50%">
+      <img src="docs/images/camera.jpg" width="100%">
+    </td>
+  </tr>
+  <tr>
+    <td width="50%">
+      <img src="docs/images/fpv-goggles.jpg" width="100%">
+    </td>
+    <td width="50%">
+      <img src="docs/images/rover-complete.jpg" width="100%">
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2" align="center">
+      <img src="docs/images/rover-fpv.jpg" width="50%">
+    </td>
+  </tr>
+</table>
 
 ## Repository
 
