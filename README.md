@@ -21,9 +21,8 @@ Current capabilities include:
 * modified chassis and component mounting
 * onboard analog camera and video transmitter
 * FPV goggle operation
-* repairable and replaceable modular components
+* repairable and replaceable modular components found from common devices
 
-The next stage is adding embedded control and sensors so the vehicle can collect data and eventually perform semi-autonomous behaviours.
 
 ## Hardware
 
@@ -42,6 +41,10 @@ The next stage is adding embedded control and sensors so the vehicle can collect
 | Sensors    | Expansion planned             |
 
 ## Architecture
+
+<p align="center">
+  <img src="docs/wiring/FPVR-WD-001_Rev-A.jpg" width="100%">
+</p>
 
 ```text
                     FPV SYSTEM
@@ -89,7 +92,7 @@ The next stage is adding embedded control and sensors so the vehicle can collect
 * [x] rebuild donor RC chassis
 * [x] repair drivetrain and steering
 * [x] integrate radio receiver
-* [x] configure forward / brake / reverse
+* [x] configure forward / brake
 * [x] establish reliable LiPo power system
 
 ### Phase 2: FPV
@@ -100,23 +103,6 @@ The next stage is adding embedded control and sensors so the vehicle can collect
 * [x] verify live video through goggles
 * [x] perform initial FPV driving tests
 
-### Phase 3: Embedded systems
-
-* [ ] integrate Arduino controller
-* [ ] add battery voltage monitoring
-* [ ] add distance / obstacle sensors
-* [ ] collect vehicle telemetry
-* [ ] add lighting and status indicators
-* [ ] interface RC signals with microcontroller
-
-### Phase 4: Long-range / robotics
-
-* [ ] investigate longer-range control radio
-* [ ] GPS position sensing
-* [ ] telemetry downlink
-* [ ] failsafe behaviour
-* [ ] autonomous emergency stop
-* [ ] waypoint / assisted navigation experiments
 
 ## Design philosophy
 
@@ -124,7 +110,8 @@ This isn’t intended to be a polished commercial RC build.
 
 The rover is deliberately a **Frankenstein platform**: existing RC hardware, fabricated mounts, repurposed components, custom wiring, embedded electronics, and software are combined as needed.
 
-That makes it useful as a test bed where individual systems can be modified without designing an entire vehicle from scratch.
+This learning project helps to learn reverse engineering and hardware hacking, to use existing components from other devices and build something else.
+
 
 ## Build gallery
 
@@ -158,4 +145,4 @@ fpv-rover-lab/
 
 **Active development**
 
-The rover is currently operational under manual RC control with working onboard FPV. Embedded sensing, telemetry, and Arduino integration are the next major development stages.
+The rover is currently operational under manual RC control with working onboard FPV.
