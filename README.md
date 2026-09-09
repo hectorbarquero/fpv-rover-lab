@@ -116,9 +116,8 @@ This learning project helps to learn reverse engineering and hardware hacking, t
 ## Build gallery
 
 <p align="center">
-  <img src="docs/images/electronics.jpg" width="32%">
-  <img src="docs/images/chassis.jpg" width="32%">
-  <img src="docs/images/camera.jpg" width="32%">
+  <img src="docs/images/electronics.jpg" width="50%">
+  <img src="docs/images/camera.jpg" width="50%">
 </p>
 
 <p align="center">
